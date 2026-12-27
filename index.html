@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вольный Linux</title>
+  <meta name="description" content="Вольный Linux — сообщество за свободу слова и демократическую модерацию в Linux-чатах.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Вольный Linux — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Вольный Linux</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#cards">Карточки</a>
+        <a href="https://t.me/democracy_chat" target="_blank" rel="noopener">Чат</a>
+        <a href="https://github.com/democracy1984" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="kicker">Свобода слова · демократическая модерация · Linux</p>
+      <h1>Вольный Linux</h1>
+      <p class="lead">
+        Пространство для тех, кто не согласен с диктатурой в Linux-сообществах.
+        Карточки ниже — проекты, ссылки и заметки сообщества.
+      </p>
+    </section>
+
+    <section id="cards" class="wrap section" aria-labelledby="cards-title">
+      <div class="section-head">
+        <h2 id="cards-title">Карточки</h2>
+        <span id="card-count" class="count" aria-live="polite"></span>
+      </div>
+      <div id="cards-grid" class="cards-grid" aria-busy="true"></div>
+      <p id="cards-empty" class="empty" hidden>Пока нет карточек. Добавьте первую в админке.</p>
+      <p id="cards-error" class="error" hidden>
+        Не удалось загрузить карточки. <button class="link-button" id="retry" type="button">Повторить</button>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-note">Вольный Linux — сообщество свободы слова и открытых правил.</p>
+      <div class="footer-links">
+        <a href="https://t.me/democracy_no_elections" target="_blank" rel="noopener">Канал</a>
+        <a href="https://t.me/democracy_chat" target="_blank" rel="noopener">Чат</a>
+        <a href="https://github.com/democracy1984" target="_blank" rel="noopener">GitHub</a>
+        <a href="admin.html">Управление</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "telegram-channel",
+    "title": "Democracy",
+    "text": "Главный канал движения: новости бота, обновления кода, карикатуры на диктаторов и разборы модерации в Linux-сообществах.",
+    "link": "https://t.me/democracy_no_elections",
+    "image": "",
+    "tag": "Канал",
+    "createdAt": "2026-12-27T12:00:00.000Z"
+  },
+  {
+    "id": "telegram-chat",
+    "title": "Democracy Chat",
+    "text": "Живое обсуждение свободы слова, Linux и справедливых правил. Заходите спорить и предлагать.",
+    "link": "https://t.me/democracy_chat",
+    "image": "",
+    "tag": "Чат",
+    "createdAt": "2026-12-27T12:01:00.000Z"
+  },
+  {
+    "id": "libertyban",
+    "title": "LibertyBan",
+    "text": "Telegram-бот демократической модерации: наказания выносят сами участники, а не один админ.",
+    "link": "https://github.com/democracy1984/libertyban",
+    "image": "",
+    "tag": "Код",
+    "createdAt": "2026-12-27T12:02:00.000Z"
+  },
+  {
+    "id": "democracy-bot",
+    "title": "Democracy",
+    "text": "Исходники бота и правила сообщества. PR приветствуются.",
+    "link": "https://github.com/democracy1984/democracy",
+    "image": "",
+    "tag": "Код",
+    "createdAt": "2026-12-27T12:03:00.000Z"
+  }
+]
