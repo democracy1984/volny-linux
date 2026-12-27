@@ -12,18 +12,6 @@
     "editTokenHash": "8bc7dfbb8b6ab8e541c4e991c3ee0c2ca2af7332c4b5efb183d3aec3505ec6fe"
   },
   {
-    "id": "73f915bf-fa8b-4746-8dd5-70b8c8ac06b4",
-    "author": "Тестовый глашатай",
-    "title": "Проверка парламента (изменено)",
-    "text": "Временное предложение для проверки публикации, редактирования и переноса между главами. Правка в течение часа.",
-    "image": "",
-    "status": "approved",
-    "createdAt": "2026-12-27T14:30:12.711Z",
-    "updatedAt": "2026-12-27T14:31:47.202Z",
-    "decidedAt": "2026-12-27T14:31:47.202Z",
-    "editTokenHash": "a80b64a3e7b0c588afdd5d32c27925d3eda8a7a87d2a84c4442aad6ab1a1d8d9"
-  },
-  {
     "id": "site-launch",
     "author": "Democracy",
     "title": "Запустить сайт сообщества «Вольный Linux»",
