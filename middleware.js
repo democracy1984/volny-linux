@@ -1,5 +1,5 @@
 export const config = {
-  matcher: ['/admin', '/admin.html', '/admin/:path*', '/api/:path*'],
+  matcher: ['/admin', '/admin.html', '/admin/:path*', '/api/admin/:path*'],
 };
 
 function timingSafeEqualString(a, b) {

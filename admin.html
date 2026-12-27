@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Управление карточками — Вольный Linux</title>
-  <meta name="description" content="Создание и удаление карточек на сайте «Вольный Linux».">
+  <title>Управление предложениями — Вольный Linux</title>
+  <meta name="description" content="Админка парламента Вольного Linux: перенос предложений между главами.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#f4f1ea">
+  <meta name="theme-color" content="#0c0d0c">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -14,7 +14,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Вольный Linux — на главную">
-        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-mark" aria-hidden="true">ВЛ</span>
         <span>Вольный Linux</span>
       </a>
       <nav class="nav" aria-label="Основная навигация">
@@ -25,59 +25,21 @@
   </header>
 
   <main class="wrap admin-wrap">
-    <section class="admin-head">
-      <p class="kicker">Управление</p>
-      <h1>Карточки</h1>
-      <p class="lead">Новая карточка сохраняется в репозиторий, после чего Vercel автоматически обновляет сайт.</p>
+    <section class="admin-hero" aria-labelledby="admin-title">
+      <p class="kicker">Парламент · Админка</p>
+      <h1 id="admin-title">Управление<br>предложениями</h1>
+      <p class="lead">
+        Переносите предложения между главами: из «Вынесено на рассмотрение» — в «Утверждено и взято в работу»,
+        затем в «Выполненные». Каждое действие сохраняется в git.
+      </p>
+      <div class="row">
+        <button id="refresh-admin" class="button button-ink" type="button">Обновить</button>
+        <span id="admin-status" class="status" role="status" aria-live="polite"></span>
+      </div>
     </section>
 
-    <div class="admin-grid">
-      <section class="panel" aria-labelledby="new-card-title">
-        <div class="panel-head">
-          <h2 id="new-card-title">Новая карточка</h2>
-        </div>
-        <form id="card-form" class="panel-body" novalidate>
-          <div class="field">
-            <label for="title">Заголовок <span aria-hidden="true">*</span></label>
-            <input id="title" name="title" type="text" maxlength="80" required>
-          </div>
-          <div class="field">
-            <label for="text">Текст <span aria-hidden="true">*</span></label>
-            <textarea id="text" name="text" rows="4" maxlength="600" required></textarea>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="tag">Метка</label>
-              <input id="tag" name="tag" type="text" maxlength="30" placeholder="Код, Канал, Событие…">
-            </div>
-            <div class="field">
-              <label for="link">Ссылка</label>
-              <input id="link" name="link" type="url" maxlength="500" placeholder="https://…">
-            </div>
-          </div>
-          <div class="field">
-            <label for="image">Изображение (URL)</label>
-            <input id="image" name="image" type="url" maxlength="500" placeholder="https://… (необязательно)">
-          </div>
-          <div class="row">
-            <button id="submit-card" class="button" type="submit">Опубликовать</button>
-            <span id="form-status" class="status" role="status" aria-live="polite"></span>
-          </div>
-        </form>
-      </section>
-
-      <section class="panel" aria-labelledby="existing-title">
-        <div class="panel-head">
-          <h2 id="existing-title">Опубликованные</h2>
-          <button id="refresh" class="button button-ghost button-small" type="button">Обновить</button>
-        </div>
-        <div class="panel-body">
-          <p id="admin-error" class="error" hidden></p>
-          <ul id="card-list" class="card-list"></ul>
-          <p id="admin-empty" class="empty" hidden>Карточек пока нет.</p>
-        </div>
-      </section>
-    </div>
+    <p id="admin-error" class="error-box" hidden></p>
+    <div id="admin-columns" class="admin-columns" aria-busy="true"></div>
   </main>
 
   <footer class="site-footer">

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Вольный Linux</title>
-  <meta name="description" content="Вольный Linux — сообщество за свободу слова и демократическую модерацию в Linux-чатах.">
-  <meta name="theme-color" content="#f4f1ea">
+  <title>Вольный Linux — Голос сообщества</title>
+  <meta name="description" content="Вольный Linux — площадка предложений сообщества: вынесено на рассмотрение, утверждено и взято в работу, выполнено.">
+  <meta name="theme-color" content="#0c0d0c">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -13,43 +13,146 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Вольный Linux — на главную">
-        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-mark" aria-hidden="true">ВЛ</span>
         <span>Вольный Linux</span>
       </a>
       <nav class="nav" aria-label="Основная навигация">
-        <a href="#cards">Карточки</a>
+        <a href="#chapters">Главы</a>
+        <a href="#submit">Подать предложение</a>
         <a href="https://t.me/democracy_chat" target="_blank" rel="noopener">Чат</a>
-        <a href="https://github.com/democracy1984" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <p class="kicker">Свобода слова · демократическая модерация · Linux</p>
-      <h1>Вольный Linux</h1>
-      <p class="lead">
-        Пространство для тех, кто не согласен с диктатурой в Linux-сообществах.
-        Карточки ниже — проекты, ссылки и заметки сообщества.
-      </p>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">Парламент Вольного Linux</p>
+        <h1 id="hero-title">Голос<br>сообщества</h1>
+        <p class="lead">
+          Любой может предложить идею. Предложения открыто проходят три главы:
+          выносятся на рассмотрение, берутся в работу и отмечаются выполненными.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-ink" href="#submit">Подать предложение</a>
+          <a class="button button-outline" href="#chapters">Смотреть главы</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Сводка по предложениям">
+        <div class="stat stat-pending">
+          <span class="stat-label">На рассмотрении</span>
+          <strong class="stat-value" data-stat="pending">0</strong>
+        </div>
+        <div class="stat stat-approved">
+          <span class="stat-label">В работе</span>
+          <strong class="stat-value" data-stat="approved">0</strong>
+        </div>
+        <div class="stat stat-done">
+          <span class="stat-label">Выполнено</span>
+          <strong class="stat-value" data-stat="done">0</strong>
+        </div>
+      </div>
     </section>
 
-    <section id="cards" class="wrap section" aria-labelledby="cards-title">
-      <div class="section-head">
-        <h2 id="cards-title">Карточки</h2>
-        <span id="card-count" class="count" aria-live="polite"></span>
+    <section id="chapters" class="section" aria-labelledby="chapters-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-code">Глава 01</span>
+          <h2 id="chapters-title">Главы решений</h2>
+        </div>
+        <button id="refresh-proposals" class="button button-gold button-small" type="button">Обновить</button>
       </div>
-      <div id="cards-grid" class="cards-grid" aria-busy="true"></div>
-      <p id="cards-empty" class="empty" hidden>Пока нет карточек. Добавьте первую в админке.</p>
-      <p id="cards-error" class="error" hidden>
-        Не удалось загрузить карточки. <button class="link-button" id="retry" type="button">Повторить</button>
-      </p>
+
+      <div class="tabs" role="tablist" aria-label="Главы предложений">
+        <button class="tab tab-pending is-active" id="tab-pending" type="button" role="tab" aria-selected="true" aria-controls="chapter-panel" data-tab="pending">
+          <span>Вынесено на рассмотрение</span>
+          <span class="tab-count" data-count="pending">0</span>
+        </button>
+        <button class="tab tab-approved" id="tab-approved" type="button" role="tab" aria-selected="false" aria-controls="chapter-panel" data-tab="approved" tabindex="-1">
+          <span>Утверждено и взято в работу</span>
+          <span class="tab-count" data-count="approved">0</span>
+        </button>
+        <button class="tab tab-done" id="tab-done" type="button" role="tab" aria-selected="false" aria-controls="chapter-panel" data-tab="done" tabindex="-1">
+          <span>Выполненные</span>
+          <span class="tab-count" data-count="done">0</span>
+        </button>
+      </div>
+
+      <div id="chapter-panel" class="chapter-panel" role="tabpanel" aria-labelledby="tab-pending" tabindex="0">
+        <div class="chapter-head">
+          <h3 id="chapter-title">Вынесено на рассмотрение</h3>
+          <span id="chapter-count" class="chapter-count"></span>
+        </div>
+        <div id="proposals-grid" class="proposals-grid" aria-busy="true"></div>
+        <p id="chapter-empty" class="empty-state" hidden>В этой главе пока пусто.</p>
+        <p id="proposals-error" class="error-box" hidden>
+          Не удалось загрузить предложения.
+          <button class="link-button" id="retry-proposals" type="button">Повторить</button>
+        </p>
+      </div>
+    </section>
+
+    <section id="submit" class="section" aria-labelledby="submit-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-code">Глава 02</span>
+          <h2 id="submit-title">Подать предложение</h2>
+        </div>
+      </div>
+
+      <div class="submit-layout">
+        <form id="proposal-form" class="proposal-form" novalidate>
+          <div id="edit-banner" class="edit-banner" hidden>
+            <span>Редактирование обращения</span>
+            <button id="cancel-edit" class="button button-ink button-small" type="button">Отмена</button>
+          </div>
+
+          <div class="field">
+            <label for="author">Как вас представить</label>
+            <input id="author" name="author" type="text" maxlength="60" autocomplete="nickname" placeholder="Имя или ник (необязательно)">
+          </div>
+          <div class="field">
+            <label for="title">Заголовок <span aria-hidden="true">*</span></label>
+            <input id="title" name="title" type="text" maxlength="120" required placeholder="Коротко: что предлагаете">
+          </div>
+          <div class="field">
+            <label for="text">Суть предложения <span aria-hidden="true">*</span></label>
+            <textarea id="text" name="text" rows="6" maxlength="2000" required placeholder="Опишите идею, проблему и что стоит сделать"></textarea>
+          </div>
+          <div class="field">
+            <label for="image">Изображение (URL)</label>
+            <input id="image" name="image" type="url" maxlength="500" placeholder="https://… (необязательно)">
+          </div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-footer">
+            <button id="submit-proposal" class="button button-gold" type="submit">Отправить предложение</button>
+            <span id="form-status" class="status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <aside class="rules-card" aria-labelledby="rules-title">
+          <span class="section-code">Регламент</span>
+          <h3 id="rules-title">Как это работает</h3>
+          <ul class="rules-list">
+            <li>Предложение сразу попадает в главу «Вынесено на рассмотрение».</li>
+            <li>В течение <strong>часа</strong> после отправки его можно изменить в этом браузере.</li>
+            <li>Глава парламента переносит принятые пункты в «Утверждено и взято в работу», затем в «Выполненные».</li>
+            <li>Одно предложение — одна мысль. Спам, оскорбления и реклама отклоняются.</li>
+            <li>Работают лимиты на частоту отправки, проверка на робота и модерация.</li>
+          </ul>
+        </aside>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p class="footer-note">Вольный Linux — сообщество свободы слова и открытых правил.</p>
+      <p class="footer-note">Вольный Linux — голос сообщества и открытые решения.</p>
       <div class="footer-links">
         <a href="https://t.me/democracy_no_elections" target="_blank" rel="noopener">Канал</a>
         <a href="https://t.me/democracy_chat" target="_blank" rel="noopener">Чат</a>
