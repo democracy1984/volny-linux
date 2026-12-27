@@ -9,15 +9,6 @@
     "createdAt": "2026-12-27T13:54:26.593Z"
   },
   {
-    "id": "telegram-channel",
-    "title": "Democracy",
-    "text": "Главный канал движения: новости бота, обновления кода, карикатуры на диктаторов и разборы модерации в Linux-сообществах.",
-    "link": "https://t.me/democracy_no_elections",
-    "image": "",
-    "tag": "Канал",
-    "createdAt": "2026-12-27T12:00:00.000Z"
-  },
-  {
     "id": "telegram-chat",
     "title": "Democracy Chat",
     "text": "Живое обсуждение свободы слова, Linux и справедливых правил. Заходите спорить и предлагать.",
