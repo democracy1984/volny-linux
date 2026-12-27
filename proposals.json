@@ -1,5 +1,17 @@
 [
   {
+    "id": "3e8ea6ad-883d-42d9-8c98-4b220215b045",
+    "author": "smt",
+    "title": "Устроить всемирную анкап революцию",
+    "text": "а хуле нет",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Anarcho-capitalism.svg/960px-Flag_of_Anarcho-capitalism.svg.png",
+    "status": "pending",
+    "createdAt": "2026-12-27T15:05:23.204Z",
+    "updatedAt": "2026-12-27T15:05:23.204Z",
+    "decidedAt": "",
+    "editTokenHash": "987857d4736c48ecfa2e15ac3be0575d86941b611c0b84f9a02fe791abc0c8e3"
+  },
+  {
     "id": "site-launch",
     "author": "Democracy",
     "title": "Запустить сайт сообщества «Вольный Linux»",
