@@ -9,15 +9,6 @@
     "createdAt": "2026-12-27T13:54:26.593Z"
   },
   {
-    "id": "libertyban",
-    "title": "LibertyBan",
-    "text": "Telegram-бот демократической модерации: наказания выносят сами участники, а не один админ.",
-    "link": "https://github.com/democracy1984/libertyban",
-    "image": "",
-    "tag": "Код",
-    "createdAt": "2026-12-27T12:02:00.000Z"
-  },
-  {
     "id": "democracy-bot",
     "title": "Democracy",
     "text": "Исходники бота и правила сообщества. PR приветствуются.",
