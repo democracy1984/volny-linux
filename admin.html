@@ -31,26 +31,6 @@
       <p class="lead">Новая карточка сохраняется в репозиторий, после чего Vercel автоматически обновляет сайт.</p>
     </section>
 
-    <details class="panel" id="token-panel">
-      <summary>Доступ к GitHub</summary>
-      <div class="panel-body">
-        <p class="hint">
-          Нужен fine-grained token для репозитория
-          <code>democracy1984/volny-linux</code> с правом <strong>Contents: Read and write</strong>.
-          Токен хранится только в этом браузере.
-        </p>
-        <div class="field">
-          <label for="token">GitHub token</label>
-          <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
-        </div>
-        <div class="row">
-          <button id="save-token" class="button" type="button">Сохранить токен</button>
-          <button id="clear-token" class="button button-ghost" type="button">Забыть токен</button>
-          <span id="token-status" class="status" role="status"></span>
-        </div>
-      </div>
-    </details>
-
     <div class="admin-grid">
       <section class="panel" aria-labelledby="new-card-title">
         <div class="panel-head">
@@ -102,7 +82,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p class="footer-note">Изменения сохраняются в GitHub и попадают в историю репозитория.</p>
+      <p class="footer-note">Страница закрыта Basic Auth. Изменения сохраняются в GitHub и попадают в историю репозитория.</p>
       <div class="footer-links">
         <a href="/">На главную</a>
         <a href="https://github.com/democracy1984/volny-linux" target="_blank" rel="noopener">Исходники</a>
