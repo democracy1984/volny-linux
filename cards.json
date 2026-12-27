@@ -9,15 +9,6 @@
     "createdAt": "2026-12-27T13:54:26.593Z"
   },
   {
-    "id": "telegram-chat",
-    "title": "Democracy Chat",
-    "text": "Живое обсуждение свободы слова, Linux и справедливых правил. Заходите спорить и предлагать.",
-    "link": "https://t.me/democracy_chat",
-    "image": "",
-    "tag": "Чат",
-    "createdAt": "2026-12-27T12:01:00.000Z"
-  },
-  {
     "id": "libertyban",
     "title": "LibertyBan",
     "text": "Telegram-бот демократической модерации: наказания выносят сами участники, а не один админ.",
