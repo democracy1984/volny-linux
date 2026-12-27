@@ -17,11 +17,18 @@
 
 ## Деплой на Vercel
 
-1. Откройте [vercel.com/new](https://vercel.com/new) и импортируйте репозиторий `democracy1984/volny-linux`.
-2. Framework Preset: **Other**. Build Command и Output Directory оставьте пустыми.
-3. Нажмите **Deploy**.
+Сайт задеплоен в проекте Vercel `volny-linux` (команда `DEMOCRACY`):
+**https://volny-linux-democracy-1984.vercel.app**
 
-После этого любой коммит в `main` будет автоматически обновлять сайт. Переменные окружения не нужны.
+Автодеплой устроен через GitHub Actions (`.github/workflows/deploy.yml`): каждый push в `main`
+запускает `vercel deploy --prod`. В настройках репозитория должны быть секреты:
+
+- `VERCEL_TOKEN` — токен Vercel;
+- `VERCEL_ORG_ID` — `team_8ItIStkkC3TXgJ1mjuuh2aiG`;
+- `VERCEL_PROJECT_ID` — `prj_ikI3LCkqrJDr3R3VG6uabPjWpgr7`.
+
+Альтернатива — установить GitHub-интеграцию Vercel и подключить репозиторий в настройках проекта:
+тогда Vercel будет деплоить напрямую по push, а workflow можно удалить.
 
 ## Доступ к админке
 
