@@ -1040,15 +1040,26 @@ textarea:focus-visible,
 
   .header-inner {
     min-height: 58px;
+    gap: 10px;
   }
 
   .brand {
-    font-size: 0.9rem;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
   }
 
   .nav {
     gap: 12px;
-    font-size: 0.64rem;
+    font-size: 0.62rem;
+  }
+
+  .nav a[href="#chapters"] {
+    display: none;
   }
 
   .hero {
@@ -1058,7 +1069,7 @@ textarea:focus-visible,
   }
 
   .hero h1 {
-    font-size: clamp(2.35rem, 12.5vw, 3.7rem);
+    font-size: clamp(1.95rem, 9.6vw, 2.9rem);
   }
 
   .hero-stats {
