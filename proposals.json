@@ -1,5 +1,17 @@
 [
   {
+    "id": "73f915bf-fa8b-4746-8dd5-70b8c8ac06b4",
+    "author": "Тестовый глашатай",
+    "title": "Проверка парламента",
+    "text": "Временное предложение для проверки публикации, редактирования и переноса между главами.",
+    "image": "",
+    "status": "pending",
+    "createdAt": "2026-12-27T14:30:12.711Z",
+    "updatedAt": "2026-12-27T14:30:12.711Z",
+    "decidedAt": "",
+    "editTokenHash": "a80b64a3e7b0c588afdd5d32c27925d3eda8a7a87d2a84c4442aad6ab1a1d8d9"
+  },
+  {
     "id": "site-launch",
     "author": "Democracy",
     "title": "Запустить сайт сообщества «Вольный Linux»",
