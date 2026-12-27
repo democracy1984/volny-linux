@@ -1,17 +1,5 @@
 [
   {
-    "id": "940a27d8-c12d-4947-8fa8-108e91167254",
-    "author": "Аноним",
-    "title": "Хочу ебнуть байрактаром по Диабло",
-    "text": "Не ну а хуле",
-    "image": "",
-    "status": "rejected",
-    "createdAt": "2026-12-27T14:44:50.614Z",
-    "updatedAt": "2026-12-27T15:03:57.491Z",
-    "decidedAt": "2026-12-27T15:03:57.491Z",
-    "editTokenHash": "c8f79e9bdaa6a0bd0c0a6ea1c515c7b27276c3cd9ae43e57a94e9bbd28135319"
-  },
-  {
     "id": "site-launch",
     "author": "Democracy",
     "title": "Запустить сайт сообщества «Вольный Linux»",
