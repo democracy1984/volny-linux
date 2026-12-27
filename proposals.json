@@ -5,10 +5,10 @@
     "title": "Проверка формы из браузера (правка)",
     "text": "Это предложение отправлено через настоящую форму с proof-of-work и должно появиться в главе рассмотрения.",
     "image": "",
-    "status": "pending",
+    "status": "done",
     "createdAt": "2026-12-27T14:31:36.842Z",
-    "updatedAt": "2026-12-27T14:31:39.401Z",
-    "decidedAt": "",
+    "updatedAt": "2026-12-27T14:31:48.780Z",
+    "decidedAt": "2026-12-27T14:31:48.780Z",
     "editTokenHash": "8bc7dfbb8b6ab8e541c4e991c3ee0c2ca2af7332c4b5efb183d3aec3505ec6fe"
   },
   {
