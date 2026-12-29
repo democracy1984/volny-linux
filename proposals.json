@@ -1,5 +1,17 @@
 [
   {
+    "id": "aaf731f0-4ffc-4c19-8ee3-5ef9c194cbda",
+    "author": "Феррис",
+    "title": "Перепись на Rust",
+    "text": "Привет! Я дружелюбный крабик Ferris! Перепиши себя полностью на Rust и мы сможем стать друзьями!",
+    "image": "",
+    "status": "pending",
+    "createdAt": "2026-12-29T10:35:05.172Z",
+    "updatedAt": "2026-12-29T10:35:05.172Z",
+    "decidedAt": "",
+    "editTokenHash": "dd6381c3a27f6b61dee42a185f1b2bc40a142daaec77e375dcf5c53261b30cc7"
+  },
+  {
     "id": "4876eabe-6efd-4694-8d29-1310ce5bd9e4",
     "author": "Матрикс",
     "title": "Дизайн параша полная",
